@@ -1,0 +1,10 @@
+[package]
+name = "firmware_storage"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97.1"
+repository = "https://github.com/syrtcevvi/firmware_storage"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
